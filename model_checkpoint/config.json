@@ -1,0 +1,9 @@
+{
+  "encoder_dir": "encoder",
+  "encoder_name": "thenlper/gte-small",
+  "chunk_words": 200,
+  "C": 100,
+  "class_weight": "balanced",
+  "threshold": 0.5,
+  "seed": 42
+}
